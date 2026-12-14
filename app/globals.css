@@ -1,4 +1,7 @@
 :root {
+  --font-body: 'Inter';
+  --font-display: 'Space Grotesk';
+  --font-warning: 'Roboto';
   --black: #0a0a0a;
   --black-2: #121412;
   --green: #0f3b2a;

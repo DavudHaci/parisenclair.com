@@ -4,6 +4,8 @@ const nextConfig = {
   output: 'export',
   images: { unoptimized: true },
   trailingSlash: true,
+  // ESLint n'est pas installé dans ce projet : ne pas le lancer pendant le build.
+  eslint: { ignoreDuringBuilds: true },
 };
 
 export default nextConfig;
