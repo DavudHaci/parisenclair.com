@@ -6,7 +6,7 @@
 
 export const site = {
   name: 'Paris en Clair',
-  domain: 'parisenclair.com',
+  domain: 'www.parisenclair.com', // adresse canonique (le domaine nu redirige vers www)
   tagline: 'Comparatif éditorial des sites de paris agréés ANJ',
 
   // Éditeur personne physique (LCEN art. 6 : nom, domicile, téléphone, e-mail).

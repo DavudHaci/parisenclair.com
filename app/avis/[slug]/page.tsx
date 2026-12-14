@@ -43,6 +43,8 @@ export default async function BrandPage({ params }: Props) {
           <p key={i}>{para}</p>
         ))}
 
+        {b.facts.rows.length > 0 && (
+          <>
         <h2>Fiche pratique</h2>
         <div style={{ overflowX: 'auto' }}>
           <table className="facts">
@@ -62,6 +64,8 @@ export default async function BrandPage({ params }: Props) {
           Relevé : {b.facts.asOf}, à partir des informations publiées par l'opérateur. Moyens de paiement et délais de
           retrait : consultez la rubrique d'aide de l'opérateur, seule à jour.
         </p>
+          </>
+        )}
 
         <h2>Fiche opérateur</h2>
         <ul>
