@@ -17,13 +17,6 @@ export default function BrandRow({ brand }: { brand: Brand }) {
           ))}
         </div>
       </div>
-      <div className="offer">
-        <b>{brand.offer}</b>
-        <span className="small">{brand.offerTerms}</span>
-        {brand.rating !== null && (
-          <div className="rating">Notre note : <b>{brand.rating.toFixed(1).replace('.', ',')}</b>/10</div>
-        )}
-      </div>
       <div className="cta">
         <a className="btn" href={brand.affiliateUrl} target="_blank" rel="nofollow noopener">
           Voir le site

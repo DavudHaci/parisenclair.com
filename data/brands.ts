@@ -10,9 +10,6 @@ export type Brand = {
   licences: string[];
   desc: string;
   highlights: string[];
-  offer: string;
-  offerTerms: string;
-  rating: number | null; // ex. 9.5 — null = note masquée
   affiliateUrl: string; // lien vers le site de l'opérateur (UTM) ; lien d'affiliation officiel si un accord est signé
   opinion: string; // avis de la rédaction
   review: string[]; // présentation éditoriale fondée sur des faits vérifiables

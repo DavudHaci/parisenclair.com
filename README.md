@@ -12,7 +12,7 @@ Le dossier `out/` s'héberge partout (Vercel, Netlify, OVH, cPanel…).
 | Fichier | Contenu |
 |---|---|
 | `data/site.ts` | (rempli) Nom du site, domaine, éditeur (société, adresse, RCS, SIRET, TVA, directeur), hébergeur, outils de mesure, programmes d'affiliation |
-| `data/brands.json` | Par marque : `affiliateUrl` (lien vers l'opérateur ; à remplacer par le lien d'affiliation officiel si un accord est signé, puis rétablir les mentions « Annonce » et de rémunération), `offer`, `offerTerms`, `rating` (ou `null`), `logo` |
+| `data/brands.json` | Par marque : `affiliateUrl` (lien vers l'opérateur ; à remplacer par le lien d'affiliation officiel si un accord est signé, puis rétablir les mentions « Annonce » et de rémunération), `logo` |
 | `public/logos/` | Logos officiels issus du kit média de chaque programme d'affiliation |
 
 Ajouter une marque = ajouter un objet dans `brands.json` (uniquement des opérateurs présents sur la liste officielle de l'ANJ). Sa page `/avis/<slug>/` est créée automatiquement.

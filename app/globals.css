@@ -67,7 +67,7 @@ body { padding-bottom: 76px; }
 .brand-list { display: flex; flex-direction: column; gap: 14px; margin-top: 24px; }
 .brand-row {
   display: grid;
-  grid-template-columns: 180px minmax(0, 1fr) 210px 190px;
+  grid-template-columns: 180px minmax(0, 1fr) 190px;
   align-items: center;
   gap: 20px;
   background: linear-gradient(90deg, var(--green) 0%, var(--black-2) 60%);
@@ -94,18 +94,14 @@ body { padding-bottom: 76px; }
 .brand-info p { margin: 0; color: var(--muted); font-size: 15px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .chip { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--green-line); color: var(--text); background: rgba(0,0,0,.35); }
-.offer { font-size: 14px; }
-.offer b { display: block; color: var(--gold); font-size: 15px; }
 .cta { display: flex; flex-direction: column; gap: 6px; align-items: stretch; text-align: center; }
 .btn { display: inline-block; padding: 14px 20px; border-radius: 12px; background: var(--gold); color: var(--black); font-weight: 700; min-height: 44px; }
 .btn:hover { background: var(--gold-2); color: var(--black); text-decoration: none; }
 .btn-ghost { display: inline-block; padding: 10px 16px; border-radius: 12px; border: 1px solid var(--green-line); color: var(--text); font-size: 14px; }
-.rating { font-size: 13px; color: var(--muted); }
-.rating b { color: var(--gold); font-size: 18px; }
 
 @media (max-width: 980px) {
   .brand-row { grid-template-columns: 140px minmax(0, 1fr); }
-  .offer, .cta { grid-column: 1 / -1; }
+  .cta { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
   .brand-row { grid-template-columns: minmax(0, 1fr); }

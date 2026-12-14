@@ -78,9 +78,6 @@ export default async function BrandPage({ params }: Props) {
         <h2>En bref</h2>
         <ul>{b.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
 
-        <h2>Offre de bienvenue</h2>
-        <p><strong>{b.offer}</strong> — {b.offerTerms}</p>
-
         <p style={{ marginTop: 28 }}>
           <a className="btn" href={b.affiliateUrl} target="_blank" rel="nofollow noopener">
             Voir le site {b.name}

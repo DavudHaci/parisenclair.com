@@ -14,7 +14,7 @@ const criteria = [
 
 const faq = [
   ['Les paris sportifs en ligne sont-ils légaux en France ?', "Oui, uniquement chez un opérateur agréé par l'ANJ. Les casinos en ligne restent interdits."],
-  ["Comment vérifier qu'un site est agréé ?", 'Consultez la liste des opérateurs agréés publiée sur anj.fr. Un site agréé utilise un domaine en .fr.'],
+  ["Comment vérifier qu'un site est agréé ?", "Consultez la liste des opérateurs agréés publiée sur anj.fr : elle indique, pour chaque opérateur, les adresses de ses sites de jeu, toutes en .fr. Paris en Clair n'est pas un opérateur de jeux et ne prend aucun pari."],
   ['Ce site prend-il des paris ?', "Non. Nous sommes un comparatif éditorial : l'inscription et les paris se font sur le site de l'opérateur."],
   ['Ce site est-il rémunéré par les opérateurs ?', "Non. À ce jour, aucun opérateur ne rémunère ce site, et les opérateurs sont présentés par ordre alphabétique."],
   ["Où trouver de l'aide en cas de jeu excessif ?", 'Joueurs Info Service : 09 74 75 13 13, appel non surtaxé, ou joueurs-info-service.fr.'],
