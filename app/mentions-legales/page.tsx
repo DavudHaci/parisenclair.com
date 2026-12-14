@@ -28,7 +28,7 @@ export default function Page() {
         présente exclusivement des opérateurs agréés par l'Autorité nationale des jeux (ANJ). Interdit aux mineurs.
       </p>
       <h2>Propriété intellectuelle</h2>
-      <p>Les marques et logos des opérateurs appartiennent à leurs propriétaires respectifs et sont utilisés dans le cadre de nos accords d'affiliation.</p>
+      <p>Les marques citées appartiennent à leurs propriétaires respectifs.</p>
     </section>
   );
 }

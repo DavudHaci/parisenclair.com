@@ -16,6 +16,7 @@ export type Brand = {
   affiliateUrl: string; // remplacez par VOTRE lien d'affiliation réel
   opinion: string; // avis de la rédaction
   review: string[]; // présentation éditoriale fondée sur des faits vérifiables
+  facts: { asOf: string; rows: [string, string, string][] }; // [libellé, valeur, source]
   logo: string; // ex. "/logos/betclic.svg" — vide = nom de la marque en texte
 };
 

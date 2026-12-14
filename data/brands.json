@@ -23,10 +23,29 @@
     "logo": "/logos/bwin.svg",
     "review": [
       "bwin est exploité en France par la société B.E.S. SAS, présente sur le marché français régulé depuis son ouverture en 2010. L'opérateur détient deux agréments de l'ANJ : les paris sportifs et le poker (jeux de cercle en ligne).",
-      "Son agrément de paris sportifs a été renouvelé par l'ANJ (décision n° 2025-146) pour cinq ans à compter du 8 septembre 2025. Il couvre les paris sportifs à cote et en la forme mutuelle, accessibles uniquement depuis le domaine bwin.fr.",
-      "bwin ne propose pas de paris hippiques en France. Pour parier sur les courses, il faut se tourner vers un opérateur titulaire d'un agrément de paris hippiques."
+      "Son agrément de paris sportifs a été renouvelé par l'ANJ (décision n° 2025-146) pour cinq ans à compter du 8 septembre 2025. Il couvre les paris sportifs à cote et en la forme mutuelle, accessibles uniquement depuis le domaine bwin.fr."
     ],
-    "opinion": "bwin propose une interface claire et une offre assez complète en matière de paris sportifs. La présentation des compétitions et des statistiques facilite la navigation. L’ensemble est bien structuré, même si certaines fonctionnalités peuvent demander un peu de temps pour être prises en main."
+    "opinion": "bwin propose une interface claire et une offre assez complète en matière de paris sportifs. La présentation des compétitions et des statistiques facilite la navigation. L’ensemble est bien structuré, même si certaines fonctionnalités peuvent demander un peu de temps pour être prises en main.",
+    "facts": {
+      "asOf": "novembre 2026",
+      "rows": [
+        [
+          "Application iPhone",
+          "bwin Paris Sportifs en Ligne (éditeur : bwin.party entertainment Limited)",
+          "https://apps.apple.com/fr/app/id958883778"
+        ],
+        [
+          "Note App Store France",
+          "4,4 / 5 (environ 5 700 notes)",
+          "https://apps.apple.com/fr/app/id958883778"
+        ],
+        [
+          "Sports cités par l'opérateur",
+          "Football, tennis, basketball, rugby, cyclisme, volley-ball, moto, Formule 1, sports de combat ; plus de 90 sports annoncés",
+          "https://apps.apple.com/fr/app/id958883778"
+        ]
+      ]
+    }
   },
   {
     "slug": "pmu",
@@ -37,13 +56,11 @@
     "anjDecision": "Décision ANJ n° 2025-125 du 17 juin 2025",
     "licences": [
       "Paris sportifs",
-      "Paris hippiques",
       "Poker"
     ],
-    "desc": "Paris sportifs, paris hippiques et poker réunis sur pmu.fr.",
+    "desc": "Paris sportifs et poker sur pmu.fr.",
     "highlights": [
       "Paris sportifs agréés par l'ANJ depuis 2010",
-      "Paris hippiques agréés",
       "Poker (jeux de cercle) agréé"
     ],
     "offer": "Offre de bienvenue",
@@ -53,10 +70,19 @@
     "logo": "/logos/pmu.svg",
     "review": [
       "Le PMU (Pari Mutuel Urbain) est un groupement d'intérêt économique historiquement spécialisé dans les paris sur les courses hippiques. En ligne, il est le seul des trois opérateurs de ce comparatif à réunir les trois agréments de l'ANJ : paris sportifs, paris hippiques et poker.",
-      "Son agrément de paris sportifs a été renouvelé par l'ANJ (décision n° 2025-125) pour cinq ans à compter du 8 septembre 2025.",
-      "Pour un parieur qui suit à la fois le sport et le turf, le PMU permet de regrouper ces deux activités sur un même compte, sur le domaine pmu.fr."
+      "Son agrément de paris sportifs a été renouvelé par l'ANJ (décision n° 2025-125) pour cinq ans à compter du 8 septembre 2025."
     ],
-    "opinion": "PMU se distingue par la diversité de son offre, notamment entre les paris sportifs et les courses hippiques. La plateforme présente une organisation plutôt classique et familière. Il reste toutefois important de consulter les conditions propres à chaque activité."
+    "opinion": "PMU se distingue par la diversité de son offre, notamment entre les paris sportifs et les courses hippiques. La plateforme présente une organisation plutôt classique et familière. Il reste toutefois important de consulter les conditions propres à chaque activité.",
+    "facts": {
+      "asOf": "décembre 2026",
+      "rows": [
+        [
+          "Application iPhone",
+          "PMU Sport - Paris sportifs (éditeur : Pari Mutuel Urbain)",
+          "https://apps.apple.com/fr/app/id587844598"
+        ]
+      ]
+    }
   },
   {
     "slug": "pokerstars-sports",
@@ -72,8 +98,7 @@
     "desc": "Paris sportifs et poker, proposés par Reel Malta Limited sur pokerstarssports.fr.",
     "highlights": [
       "Paris sportifs agréés par l'ANJ depuis 2016",
-      "Poker agréé depuis 2010",
-      "Pas de paris hippiques en France"
+      "Poker agréé depuis 2010"
     ],
     "offer": "Offre de bienvenue",
     "offerTerms": "Montant et conditions à jour sur le site de l'opérateur",
@@ -82,9 +107,28 @@
     "logo": "/logos/pokerstars-sports.svg",
     "review": [
       "PokerStars Sports est la marque de paris sportifs de la société Reel Malta Limited, qui exploite aussi la salle de poker PokerStars en France. Le poker est agréé depuis 2010 ; l'agrément de paris sportifs a été délivré en 2016.",
-      "Cet agrément a été renouvelé par l'ANJ (décision n° 2025-115) sous le numéro 0006-PS-2025-05-15-AGR-02. L'offre de paris sportifs est accessible sur pokerstarssports.fr.",
-      "Comme bwin, PokerStars Sports ne propose pas de paris hippiques en France : son offre se limite aux paris sportifs et au poker."
+      "Cet agrément a été renouvelé par l'ANJ (décision n° 2025-115) sous le numéro 0006-PS-2025-05-15-AGR-02. L'offre de paris sportifs est accessible sur pokerstarssports.fr."
     ],
-    "opinion": "PokerStars Sports présente une interface moderne et une approche intéressante des paris sportifs. Les différentes options sont organisées de manière assez intuitive, même si certaines fonctionnalités peuvent sembler complexes au premier abord. Les conditions d’utilisation méritent d’être consultées attentivement."
+    "opinion": "PokerStars Sports présente une interface moderne et une approche intéressante des paris sportifs. Les différentes options sont organisées de manière assez intuitive, même si certaines fonctionnalités peuvent sembler complexes au premier abord. Les conditions d’utilisation méritent d’être consultées attentivement.",
+    "facts": {
+      "asOf": "décembre 2026",
+      "rows": [
+        [
+          "Application iPhone",
+          "PokerStars Poker Pari Sportif (éditeur : Stars Mobile Limited)",
+          "https://apps.apple.com/fr/app/pokerstars-poker-pari-sportif/id509469724"
+        ],
+        [
+          "Note App Store France",
+          "4,4 / 5 (environ 56 000 notes, application poker et paris sportifs)",
+          "https://apps.apple.com/fr/app/pokerstars-poker-pari-sportif/id509469724"
+        ],
+        [
+          "Fonctions de paris annoncées",
+          "Paris en direct, Bet Builder (sélections d'un même match), Cash Out",
+          "https://apps.apple.com/fr/app/pokerstars-poker-pari-sportif/id509469724"
+        ]
+      ]
+    }
   }
 ]

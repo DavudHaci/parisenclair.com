@@ -43,6 +43,26 @@ export default async function BrandPage({ params }: Props) {
           <p key={i}>{para}</p>
         ))}
 
+        <h2>Fiche pratique</h2>
+        <div style={{ overflowX: 'auto' }}>
+          <table className="facts">
+            <tbody>
+              {b.facts.rows.map(([label, value, src]) => (
+                <tr key={label}>
+                  <th scope="row">{label}</th>
+                  <td>
+                    {value} · <a href={src} target="_blank" rel="noopener">source</a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="small">
+          Relevé : {b.facts.asOf}, à partir des informations publiées par l'opérateur. Moyens de paiement et délais de
+          retrait : consultez la rubrique d'aide de l'opérateur, seule à jour.
+        </p>
+
         <h2>Fiche opérateur</h2>
         <ul>
           <li>Site : {b.domain}</li>

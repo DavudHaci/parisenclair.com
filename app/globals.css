@@ -154,3 +154,9 @@ body { padding-bottom: 76px; }
 .prose h1 { font-size: 40px; margin-bottom: 24px; }
 .prose h2 { font-size: 24px; margin: 32px 0 10px; color: var(--gold); }
 .prose p, .prose li { color: var(--muted); }
+
+/* Fiche pratique */
+.facts { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.facts th { color: var(--text); font-weight: 600; width: 34%; }
+.facts td { color: var(--muted); }

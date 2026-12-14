@@ -58,7 +58,7 @@ export default function Home() {
           <div>
             <h2 style={{ fontSize: 34, marginBottom: 20 }}>Disciplines phares</h2>
             <div className="pills">
-              {['Football', 'Tennis', 'Rugby', 'Basketball', 'Cyclisme', 'Handball', 'Courses hippiques'].map((s) => (
+              {['Football', 'Tennis', 'Rugby', 'Basketball', 'Cyclisme', 'Handball'].map((s) => (
                 <span className="pill" key={s}>{s}</span>
               ))}
             </div>
