@@ -21,7 +21,7 @@ export default function Page() {
       </p>
       <h2>Liens vers les opérateurs</h2>
       <p>
-        Les liens « Voir le site » sont des liens commerciaux. L'inscription, les offres et les paris sont régis par
+        Les liens « Voir le site » renvoient vers le site officiel de l'opérateur. L'inscription, les offres et les paris sont régis par
         les conditions de chaque opérateur, seules applicables. Les offres affichées sont données à titre
         informatif et peuvent évoluer : vérifiez-les sur le site de l'opérateur.
       </p>

@@ -2,13 +2,11 @@ import Link from 'next/link';
 import type { Brand } from '@/data/brands';
 import BrandLogo from './BrandLogo';
 
-export default function BrandRow({ brand, rank }: { brand: Brand; rank: number }) {
+export default function BrandRow({ brand }: { brand: Brand }) {
   return (
-    <article className={`brand-row${rank === 1 ? ' top' : ''}`}>
-      <span className="rank" aria-label={`Rang ${rank}`}>{rank}</span>
+    <article className="brand-row">
       <BrandLogo brand={brand} />
       <div className="brand-info">
-        <span className="ad-label">Annonce</span>
         <h3>{brand.name}</h3>
         <p>{brand.desc}</p>
         <div className="chips">
@@ -27,7 +25,7 @@ export default function BrandRow({ brand, rank }: { brand: Brand; rank: number }
         )}
       </div>
       <div className="cta">
-        <a className="btn" href={brand.affiliateUrl} target="_blank" rel="sponsored nofollow noopener">
+        <a className="btn" href={brand.affiliateUrl} target="_blank" rel="nofollow noopener">
           Voir le site
         </a>
         <Link className="btn-ghost" href={`/avis/${brand.slug}/`}>Lire l'avis</Link>

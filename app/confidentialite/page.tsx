@@ -84,8 +84,8 @@ export default function Page() {
 
       <h2>Liens vers les opérateurs</h2>
       <p>
-        Lorsque vous cliquez sur un lien vers un opérateur, un identifiant d'affiliation est transmis à celui-ci afin
-        d'attribuer une éventuelle inscription. Sur le site de l'opérateur, c'est sa propre politique de
+        Lorsque vous cliquez sur un lien vers un opérateur, l'adresse du lien contient des paramètres de suivi de
+        campagne (UTM) qui indiquent à l'opérateur que vous venez de ce site. Sur le site de l'opérateur, c'est sa propre politique de
         confidentialité qui s'applique.
       </p>
 

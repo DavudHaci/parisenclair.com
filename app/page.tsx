@@ -16,7 +16,7 @@ const faq = [
   ['Les paris sportifs en ligne sont-ils légaux en France ?', "Oui, uniquement chez un opérateur agréé par l'ANJ. Les casinos en ligne restent interdits."],
   ["Comment vérifier qu'un site est agréé ?", 'Consultez la liste des opérateurs agréés publiée sur anj.fr. Un site agréé utilise un domaine en .fr.'],
   ['Ce site prend-il des paris ?', "Non. Nous sommes un comparatif éditorial : l'inscription et les paris se font sur le site de l'opérateur."],
-  ['Comment êtes-vous rémunérés ?', "Par des commissions d'affiliation versées par certains opérateurs, signalées à côté des liens."],
+  ['Ce site est-il rémunéré par les opérateurs ?', "Non. À ce jour, aucun opérateur ne rémunère ce site, et les opérateurs sont présentés par ordre alphabétique."],
   ["Où trouver de l'aide en cas de jeu excessif ?", 'Joueurs Info Service : 09 74 75 13 13, appel non surtaxé, ou joueurs-info-service.fr.'],
 ];
 
@@ -42,13 +42,13 @@ export default function Home() {
       <section id="selection" className="container section" aria-labelledby="sel-titre">
         <h2 id="sel-titre" style={{ fontSize: 34 }}>Notre sélection d'opérateurs agréés</h2>
         <p className="small" style={{ maxWidth: 820, fontSize: 15 }}>
-          Liens commerciaux : nous pouvons percevoir une commission si vous ouvrez un compte via ces liens. Cette
-          rémunération influence l'ordre d'affichage, jamais l'inclusion d'un opérateur non agréé.{' '}
+          Comparatif non rémunéré : aucun opérateur ne paie pour figurer ici. Les opérateurs sont présentés par ordre
+          alphabétique.{' '}
           <Link href="/methodologie/">Fonctionnement du comparatif</Link>
         </p>
         <div className="brand-list">
-          {brands.map((b, i) => (
-            <BrandRow key={b.slug} brand={b} rank={i + 1} />
+          {brands.map((b) => (
+            <BrandRow key={b.slug} brand={b} />
           ))}
         </div>
       </section>

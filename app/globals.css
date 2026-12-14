@@ -67,7 +67,7 @@ body { padding-bottom: 76px; }
 .brand-list { display: flex; flex-direction: column; gap: 14px; margin-top: 24px; }
 .brand-row {
   display: grid;
-  grid-template-columns: 48px 180px minmax(0, 1fr) 210px 190px;
+  grid-template-columns: 180px minmax(0, 1fr) 210px 190px;
   align-items: center;
   gap: 20px;
   background: linear-gradient(90deg, var(--green) 0%, var(--black-2) 60%);
@@ -75,14 +75,11 @@ body { padding-bottom: 76px; }
   border-radius: var(--radius);
   padding: 18px 22px;
 }
-.brand-row.top { border-color: var(--gold); }
-.rank { width: 40px; height: 40px; border-radius: 50%; background: var(--black); border: 2px solid var(--gold); color: var(--gold); display: flex; align-items: center; justify-content: center; font-weight: 700; }
 .brand-logo { height: 64px; border-radius: 12px; background: var(--black); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 10px; }
 .brand-logo img { max-height: 44px; object-fit: contain; }
 .brand-logo:has(img) { padding: 0; border: 0; background: none; }
 .brand-logo:has(img) img { width: 100%; height: 64px; max-height: none; }
 .brand-logo .wordmark { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--text); text-align: center; }
-.ad-label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: var(--black); background: var(--muted); border-radius: 4px; padding: 1px 6px; margin-bottom: 6px; }
 
 /* Bandeau cookies (non bloquant) */
 .cookie { position: fixed; left: 16px; right: 16px; bottom: 96px; z-index: 50; max-width: 760px; margin: 0 auto; background: var(--black-2); border: 1px solid var(--gold); border-radius: 16px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
@@ -107,11 +104,11 @@ body { padding-bottom: 76px; }
 .rating b { color: var(--gold); font-size: 18px; }
 
 @media (max-width: 980px) {
-  .brand-row { grid-template-columns: 40px 140px minmax(0, 1fr); }
+  .brand-row { grid-template-columns: 140px minmax(0, 1fr); }
   .offer, .cta { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
-  .brand-row { grid-template-columns: 40px minmax(0, 1fr); }
+  .brand-row { grid-template-columns: minmax(0, 1fr); }
   .brand-info { grid-column: 1 / -1; }
 }
 

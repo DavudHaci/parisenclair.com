@@ -18,18 +18,18 @@ export default function Page() {
         {site.totalLicensed} agréés par l'ANJ à la date du {site.lastReview}.
       </p>
 
-      <h2>Critères de classement</h2>
+      <h2>Critères d'analyse</h2>
       <p>
-        Agrément ANJ (condition éliminatoire), étendue de l'offre de paris, qualité de l'application mobile, outils de
-        jeu responsable, paris en direct et service client.
+        Agrément ANJ (condition éliminatoire), étendue de l'offre de paris, application mobile, outils de jeu
+        responsable, paris en direct et service client. Ces critères servent à rédiger la présentation de chaque
+        opérateur ; ils ne produisent pas de classement.
       </p>
 
-      <h2>Rémunération et influence sur le classement</h2>
+      <h2>Rémunération et ordre d'affichage</h2>
       <p>
-        Le référencement est rémunéré : {site.name} perçoit des commissions d'affiliation de la part des opérateurs
-        présentés ({brands.map((b) => b.name).join(', ')}). Cette rémunération influence l'ordre d'affichage. C'est
-        pourquoi chaque offre porte la mention « Annonce ». Elle n'a aucune influence sur l'inclusion d'un opérateur
-        non agréé, qui reste exclue.
+        Le référencement n'est pas rémunéré : à ce jour, {site.name} ne perçoit aucune commission ni aucun
+        paiement des opérateurs présentés. Les opérateurs sont affichés par ordre alphabétique. Si un accord
+        d'affiliation est conclu à l'avenir, cette page et chaque offre concernée l'indiqueront.
       </p>
 
       <h2>Mise à jour</h2>

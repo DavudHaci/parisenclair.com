@@ -82,11 +82,11 @@ export default async function BrandPage({ params }: Props) {
         <p><strong>{b.offer}</strong> — {b.offerTerms}</p>
 
         <p style={{ marginTop: 28 }}>
-          <a className="btn" href={b.affiliateUrl} target="_blank" rel="sponsored nofollow noopener">
+          <a className="btn" href={b.affiliateUrl} target="_blank" rel="nofollow noopener">
             Voir le site {b.name}
           </a>
         </p>
-        <p className="small">18+ · Lien commercial : nous pouvons percevoir une commission.</p>
+        <p className="small">18+ · Lien vers le site officiel de l'opérateur.</p>
       </section>
 
       <Responsible />

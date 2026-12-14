@@ -13,7 +13,7 @@ export type Brand = {
   offer: string;
   offerTerms: string;
   rating: number | null; // ex. 9.5 — null = note masquée
-  affiliateUrl: string; // remplacez par VOTRE lien d'affiliation réel
+  affiliateUrl: string; // lien vers le site de l'opérateur (UTM) ; lien d'affiliation officiel si un accord est signé
   opinion: string; // avis de la rédaction
   review: string[]; // présentation éditoriale fondée sur des faits vérifiables
   facts: { asOf: string; rows: [string, string, string][] }; // [libellé, valeur, source]
