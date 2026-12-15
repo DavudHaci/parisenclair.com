@@ -1,7 +1,11 @@
 import type { Metadata } from 'next';
 import { site, trackers } from '@/data/site';
 
-export const metadata: Metadata = { title: 'Confidentialité et cookies' };
+export const metadata: Metadata = {
+  title: 'Confidentialité et cookies',
+  description: 'Politique de confidentialité et de cookies de Paris en Clair : données traitées, durées de conservation, droits RGPD, hébergement.',
+  alternates: { canonical: '/confidentialite/' },
+};
 
 // Information des personnes (art. 13 RGPD) et cookies (art. 82 loi Informatique et Libertés,
 // recommandation CNIL n° 2020-092, version consolidée 2026).

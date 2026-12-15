@@ -41,7 +41,7 @@ export const site = {
 
   // Rubrique « fonctionnement du comparatif » (art. L111-7 et D111-7 Code conso).
   totalLicensed: 16, // nombre d'opérateurs agréés sur la liste ANJ à la date de mise à jour
-  lastReview: '14/12/2026', // date de la dernière vérification de la liste ANJ
+  lastReview: '15/12/2026', // date de la dernière vérification de la liste ANJ
   reviewFrequency: 'mensuelle',
 
 };

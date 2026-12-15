@@ -2,7 +2,11 @@ import type { Metadata } from 'next';
 import { brands } from '@/data/brands';
 import { site } from '@/data/site';
 
-export const metadata: Metadata = { title: 'Fonctionnement du comparatif' };
+export const metadata: Metadata = {
+  title: 'Fonctionnement du comparatif',
+  description: 'Comment fonctionne le comparatif Paris en Clair : sélection des opérateurs agréés ANJ, ordre alphabétique, absence de rémunération, mises à jour.',
+  alternates: { canonical: '/methodologie/' },
+};
 
 // Rubrique exigée des comparateurs en ligne (art. L111-7 et D111-7 du Code de la consommation),
 // accessible depuis toutes les pages via le footer.

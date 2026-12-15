@@ -1,7 +1,11 @@
 import type { Metadata } from 'next';
 import { site } from '@/data/site';
 
-export const metadata: Metadata = { title: 'Mentions légales' };
+export const metadata: Metadata = {
+  title: 'Mentions légales',
+  description: 'Mentions légales de Paris en Clair : éditeur, directrice de la publication, hébergeur et contact.',
+  alternates: { canonical: '/mentions-legales/' },
+};
 
 export default function Page() {
   const p = site.publisher;

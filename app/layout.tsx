@@ -19,7 +19,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain.replace(/[\[\]]/g, '')}`),
   title: { default: `${site.name} — ${site.tagline}`, template: `%s — ${site.name}` },
   description:
-    'Comparatif éditorial des opérateurs de paris sportifs agréés par l’ANJ en France. 18+. Jouer comporte des risques.',
+    'Comparatif éditorial et non rémunéré des opérateurs de paris sportifs agréés par l’ANJ en France. Réservé aux 18 ans et plus.',
+  alternates: { canonical: '/' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

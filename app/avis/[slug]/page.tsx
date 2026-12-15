@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const b = getBrand(slug);
-  return b ? { title: `Avis ${b.name}`, description: `${b.name} (${b.domain}), opérateur agréé ANJ. ${b.desc}` } : {};
+  return b ? { title: `Avis ${b.name}`, description: `${b.name} (${b.domain}), opérateur agréé ANJ. ${b.desc}`, alternates: { canonical: `/avis/${b.slug}/` } } : {};
 }
 
 export default async function BrandPage({ params }: Props) {

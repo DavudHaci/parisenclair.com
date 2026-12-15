@@ -1,7 +1,11 @@
 import type { Metadata } from 'next';
 import { site } from '@/data/site';
 
-export const metadata: Metadata = { title: "Conditions générales d'utilisation" };
+export const metadata: Metadata = {
+  title: 'Conditions générales d\'utilisation',
+  description: 'Conditions générales d\'utilisation du comparatif Paris en Clair : objet du site, liens vers les opérateurs agréés ANJ, responsabilité.',
+  alternates: { canonical: '/conditions-generales/' },
+};
 
 export default function Page() {
   return (
