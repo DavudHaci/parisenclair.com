@@ -35,8 +35,12 @@ export default async function BrandPage({ params }: Props) {
       </section>
 
       <section className="container section prose">
-        <h2>Notre avis</h2>
-        <p>{b.opinion}</p>
+        {b.opinion && (
+          <>
+            <h2>Notre avis</h2>
+            <p>{b.opinion}</p>
+          </>
+        )}
 
         <h2>Présentation</h2>
         {b.review.map((para, i) => (

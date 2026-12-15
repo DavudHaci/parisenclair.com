@@ -45,6 +45,62 @@
     }
   },
   {
+    "slug": "circusbet",
+    "name": "CircusBet",
+    "domain": "circusbet.fr",
+    "company": "BCFR2",
+    "anjNumber": "0059-PS-2022-07-07",
+    "anjDecision": "Décision ANJ n° 2022-193 du 7 juillet 2022",
+    "licences": [
+      "Paris sportifs"
+    ],
+    "desc": "Paris sportifs proposés par la société BCFR2 sur circusbet.fr.",
+    "highlights": [
+      "Paris sportifs agréés par l'ANJ depuis 2022",
+      "Agrément valable jusqu'en juillet 2027",
+      "Accessible depuis le domaine circusbet.fr"
+    ],
+    "affiliateUrl": "https://www.circusbet.fr/?utm_source=fr_comparateur&utm_medium=referral&utm_campaign=circus_fr_editorial_261215&utm_content=operator_listing",
+    "logo": "/logos/circusbet.svg",
+    "review": [
+      "CircusBet est la marque de paris sportifs exploitée en France par la société BCFR2. Celle-ci a obtenu son agrément de paris sportifs en ligne auprès de l'ANJ (décision n° 2022-193) sous le numéro 0059-PS-2022-07-07, pour une durée de cinq ans à compter du 7 juillet 2022.",
+      "Le nom de domaine circusbet.fr a été ajouté à cet agrément par la décision de l'ANJ n° 2024-116. L'agrément de BCFR2 porte uniquement sur les paris sportifs : l'opérateur ne propose ni paris hippiques ni poker agréés."
+    ],
+    "opinion": "",
+    "facts": {
+      "asOf": "décembre 2026",
+      "rows": []
+    }
+  },
+  {
+    "slug": "daznbet",
+    "name": "DAZN Bet",
+    "domain": "daznbet.fr",
+    "company": "BCFR4",
+    "anjNumber": "0066-PS-2025-07-24-AGR-00",
+    "anjDecision": "Décision ANJ n° 2025-151 du 24 juillet 2025",
+    "licences": [
+      "Paris sportifs"
+    ],
+    "desc": "Paris sportifs proposés par la société BCFR4 sur daznbet.fr.",
+    "highlights": [
+      "Paris sportifs agréés par l'ANJ depuis juillet 2025",
+      "Activité lancée en France fin octobre 2025",
+      "Accessible depuis le domaine daznbet.fr"
+    ],
+    "affiliateUrl": "https://www.daznbet.fr/?utm_source=fr_guide_sport&utm_medium=referral&utm_campaign=dazn_fr_selection_261215&utm_content=platform_profile",
+    "logo": "/logos/daznbet.svg",
+    "review": [
+      "DAZN Bet est exploité en France par la société BCFR4, agréée par l'ANJ pour les paris sportifs en ligne (décision n° 2025-151 du 24 juillet 2025) sous le numéro 0066-PS-2025-07-24-AGR-00. L'offre autorisée par cet agrément est accessible depuis le domaine daznbet.fr.",
+      "Selon l'ANJ, l'opérateur a lancé son activité le 30 octobre 2025. Son agrément porte uniquement sur les paris sportifs : il ne propose ni paris hippiques ni poker agréés."
+    ],
+    "opinion": "",
+    "facts": {
+      "asOf": "décembre 2026",
+      "rows": []
+    }
+  },
+  {
     "slug": "pmu",
     "name": "PMU",
     "domain": "pmu.fr",
@@ -63,7 +119,7 @@
     "affiliateUrl": "https://www.pmu.fr/?utm_source=fr_comparateur&utm_medium=referral&utm_campaign=fr_sports_directory_2026&utm_content=pmu_operator_card_02&utm_term=paris_sportifs",
     "logo": "/logos/pmu.svg",
     "review": [
-      "Le PMU (Pari Mutuel Urbain) est un groupement d'intérêt économique historiquement spécialisé dans les paris sur les courses hippiques. En ligne, il est le seul des trois opérateurs de ce comparatif à réunir les trois agréments de l'ANJ : paris sportifs, paris hippiques et poker.",
+      "Le PMU (Pari Mutuel Urbain) est un groupement d'intérêt économique historiquement spécialisé dans les paris sur les courses hippiques. En ligne, il est le seul opérateur de ce comparatif à réunir les trois agréments de l'ANJ : paris sportifs, paris hippiques et poker.",
       "Son agrément de paris sportifs a été renouvelé par l'ANJ (décision n° 2025-125) pour cinq ans à compter du 8 septembre 2025."
     ],
     "opinion": "PMU se distingue par la diversité de son offre. La plateforme présente une organisation plutôt classique et familière. Il reste toutefois important de consulter les conditions propres à chaque activité.",
