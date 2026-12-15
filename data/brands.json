@@ -99,33 +99,5 @@
       "asOf": "décembre 2026",
       "rows": []
     }
-  },
-  {
-    "slug": "pmu",
-    "name": "PMU",
-    "domain": "pmu.fr",
-    "company": "Pari Mutuel Urbain",
-    "anjNumber": "0002-PS-2025-09-08-AGR-03",
-    "anjDecision": "Décision ANJ n° 2025-125 du 17 juin 2025",
-    "licences": [
-      "Paris sportifs",
-      "Poker"
-    ],
-    "desc": "Paris sportifs et poker sur pmu.fr.",
-    "highlights": [
-      "Paris sportifs agréés par l'ANJ depuis 2010",
-      "Poker (jeux de cercle) agréé"
-    ],
-    "affiliateUrl": "https://www.pmu.fr/?utm_source=fr_comparateur&utm_medium=referral&utm_campaign=fr_sports_directory_2026&utm_content=pmu_operator_card_02&utm_term=paris_sportifs",
-    "logo": "/logos/pmu.svg",
-    "review": [
-      "Le PMU (Pari Mutuel Urbain) est un groupement d'intérêt économique historiquement spécialisé dans les paris sur les courses hippiques. En ligne, il est le seul opérateur de ce comparatif à réunir les trois agréments de l'ANJ : paris sportifs, paris hippiques et poker.",
-      "Son agrément de paris sportifs a été renouvelé par l'ANJ (décision n° 2025-125) pour cinq ans à compter du 8 septembre 2025."
-    ],
-    "opinion": "PMU se distingue par la diversité de son offre. La plateforme présente une organisation plutôt classique et familière. Il reste toutefois important de consulter les conditions propres à chaque activité.",
-    "facts": {
-      "asOf": "décembre 2026",
-      "rows": []
-    }
   }
 ]
