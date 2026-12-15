@@ -71,49 +71,5 @@
       "asOf": "décembre 2026",
       "rows": []
     }
-  },
-  {
-    "slug": "pokerstars-sports",
-    "name": "PokerStars Sports",
-    "domain": "pokerstarssports.fr",
-    "company": "Reel Malta Limited",
-    "anjNumber": "0006-PS-2025-05-15-AGR-02",
-    "anjDecision": "Décision ANJ n° 2025-115 du 15 mai 2025",
-    "licences": [
-      "Paris sportifs",
-      "Poker"
-    ],
-    "desc": "Paris sportifs et poker, proposés par Reel Malta Limited sur pokerstarssports.fr.",
-    "highlights": [
-      "Paris sportifs agréés par l'ANJ depuis 2016",
-      "Poker agréé depuis 2010"
-    ],
-    "affiliateUrl": "https://www.pokerstarssports.fr/?utm_source=fr_comparateur&utm_medium=referral&utm_campaign=fr_sports_directory_2026&utm_content=pokerstars_operator_card_03&utm_term=paris_sportifs",
-    "logo": "/logos/pokerstars-sports.svg",
-    "review": [
-      "PokerStars Sports est la marque de paris sportifs de la société Reel Malta Limited, qui exploite aussi la salle de poker PokerStars en France. Le poker est agréé depuis 2010 ; l'agrément de paris sportifs a été délivré en 2016.",
-      "Cet agrément a été renouvelé par l'ANJ (décision n° 2025-115) sous le numéro 0006-PS-2025-05-15-AGR-02. L'offre de paris sportifs est accessible sur pokerstarssports.fr."
-    ],
-    "opinion": "PokerStars Sports présente une interface moderne et une approche intéressante des paris sportifs. Les différentes options sont organisées de manière assez intuitive, même si certaines fonctionnalités peuvent sembler complexes au premier abord. Les conditions d’utilisation méritent d’être consultées attentivement.",
-    "facts": {
-      "asOf": "décembre 2026",
-      "rows": [
-        [
-          "Application iPhone",
-          "PokerStars Poker Pari Sportif (éditeur : Stars Mobile Limited)",
-          "https://apps.apple.com/fr/app/pokerstars-poker-pari-sportif/id509469724"
-        ],
-        [
-          "Note App Store France",
-          "4,4 / 5 (environ 56 000 notes, application poker et paris sportifs)",
-          "https://apps.apple.com/fr/app/pokerstars-poker-pari-sportif/id509469724"
-        ],
-        [
-          "Fonctions de paris annoncées",
-          "Paris en direct, Bet Builder (sélections d'un même match), Cash Out",
-          "https://apps.apple.com/fr/app/pokerstars-poker-pari-sportif/id509469724"
-        ]
-      ]
-    }
   }
 ]
