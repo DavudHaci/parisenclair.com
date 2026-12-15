@@ -3,7 +3,7 @@ import { site } from '@/data/site';
 
 export const metadata: Metadata = {
   title: 'Mentions légales',
-  description: 'Mentions légales de Paris en Clair : éditeur, directrice de la publication, hébergeur et contact.',
+  description: 'Mentions légales de Paris en Clair : éditeur, directeur de la publication, hébergeur et contact.',
   alternates: { canonical: '/mentions-legales/' },
 };
 
