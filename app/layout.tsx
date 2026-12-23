@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 // Polices auto-hébergées (paquets @fontsource) : aucune requête vers les serveurs de Google.
+// Layout principal de l'application Paris en Clair.
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
